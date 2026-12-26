@@ -32,10 +32,38 @@ header{
 }
 
 #One{
-    border: #ba3a46 solid 0.3px;
-    border-radius: 10px;
     display: flex;
     flex-direction: row;
     gap:30px;
+    padding: 20px;
+}
+
+#Two{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    padding: 20px;
+}
+
+#Three{
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+    padding: 20px;
+}
+
+#secundary_weapons{
+    width: 100px;
+}
+
+#definicion{
+    border: #ba3a46 solid 0.3px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+#inicio{
+    border: #ba3a46 solid 0.3px;
+    border-radius: 10px;
     padding: 20px;
 }
