@@ -3,11 +3,13 @@
 body{
     background-color: #111823;
     color: white;
+    
 } 
 
 main{
     display: flex;
     flex-direction: column;
+    padding: 70px;
 }
 
 header{
@@ -18,8 +20,9 @@ header{
         color: #ba3a46;
         align-self: left;
     }
-    h1{
+    h1,video{
         align-self: center;
+        font-size: 70px;
     }
 }
 
@@ -28,7 +31,7 @@ header{
     flex-direction: column;
 }
 
-#PairOne{
+#One{
     border: #ba3a46 solid 0.3px;
     border-radius: 10px;
     display: flex;
